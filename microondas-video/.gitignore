@@ -3,3 +3,4 @@ build/
 assets/voices/*.onnx
 assets/voices/*.onnx.json
 __pycache__/
+saida/como-funciona-um-micro-ondas.mp4
