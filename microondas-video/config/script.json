@@ -1,0 +1,81 @@
+{
+  "voices": {
+    "narrador": {
+      "model": "assets/voices/pt_BR-faber-medium.onnx",
+      "length_scale": 0.8
+    },
+    "personagem": {
+      "model": "assets/voices/pt_BR-cadu-medium.onnx",
+      "length_scale": 0.84
+    }
+  },
+  "lines": [
+    {
+      "id": "c1",
+      "scene": 1,
+      "voice": "narrador",
+      "text": "Você já parou para pensar como um micro-ondas consegue esquentar sua comida sem usar fogo? Hoje você vai descobrir o que acontece lá dentro!"
+    },
+    {
+      "id": "c2",
+      "scene": 2,
+      "voice": "narrador",
+      "text": "Por fora, parece um aparelho simples. Mas por dentro existe um sistema muito interessante! E tudo começa com uma peça chamada magnetron."
+    },
+    {
+      "id": "c3",
+      "scene": 3,
+      "voice": "narrador",
+      "text": "O magnetron transforma energia elétrica em ondas eletromagnéticas de alta frequência, chamadas micro-ondas. Essas ondas são conduzidas para dentro do aparelho por um canal especial."
+    },
+    {
+      "id": "c4",
+      "scene": 4,
+      "voice": "narrador",
+      "text": "Mas como essas ondas chegam até a comida? As paredes metálicas refletem as micro-ondas, fazendo com que elas se espalhem por diferentes regiões do interior do aparelho."
+    },
+    {
+      "id": "c5",
+      "scene": 5,
+      "voice": "narrador",
+      "text": "E agora vem a parte mais interessante! As micro-ondas interagem principalmente com moléculas polares, como as moléculas de água presentes nos alimentos. Essa interação ajuda a transformar a energia das ondas em calor, aquecendo a comida."
+    },
+    {
+      "id": "c6",
+      "scene": 6,
+      "voice": "narrador",
+      "text": "Você também já percebeu que o prato gira? Isso ajuda o alimento a passar por diferentes regiões do campo de micro-ondas, contribuindo para um aquecimento mais uniforme."
+    },
+    {
+      "id": "c7",
+      "scene": 7,
+      "voice": "narrador",
+      "text": "E aquela telinha na porta? Ela não está ali por acaso! Sua estrutura metálica ajuda a impedir que as micro-ondas escapem. Além disso, existem mecanismos de segurança que interrompem o funcionamento quando a porta é aberta."
+    },
+    {
+      "id": "c8",
+      "scene": 8,
+      "voice": "narrador",
+      "text": "E assim funciona um micro-ondas! Um aparelho que utiliza energia elétrica, ondas eletromagnéticas e um sistema inteligente para aquecer nossos alimentos."
+    },
+    {
+      "id": "c9",
+      "scene": 9,
+      "voice": "narrador",
+      "text": "E depois de toda essa tecnologia... finalmente chegou a melhor parte: a hora de comer!"
+    },
+    {
+      "id": "c9b",
+      "scene": 9,
+      "voice": "personagem",
+      "text": "Agora você já sabe como funciona um micro-ondas!"
+    },
+    {
+      "id": "c10",
+      "scene": 10,
+      "voice": "personagem",
+      "text": "Gostou de descobrir como funciona? Então comenta aqui embaixo: MICRO-ONDAS! E me conta qual objeto você quer ver por dentro no próximo vídeo!"
+    }
+  ],
+  "tempo": 1.05
+}
